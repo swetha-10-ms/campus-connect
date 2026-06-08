@@ -31,7 +31,7 @@ export default function Card({ children, className = '', title, subtitle, icon }
           )}
         </div>
       )}
-      <div className="text-slate-600 dark:text-slate-350">{children}</div>
+      <div className="text-slate-600 dark:text-slate-400">{children}</div>
     </motion.div>
   );
 }

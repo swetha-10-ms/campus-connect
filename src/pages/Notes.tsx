@@ -174,7 +174,7 @@ export default function Notes() {
         <select 
           value={branchFilter}
           onChange={(e) => setBranchFilter(e.target.value)}
-          className="px-5 py-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary shadow-sm text-sm font-semibold text-slate-600 dark:text-slate-350 transition-all cursor-pointer"
+          className="px-5 py-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary shadow-sm text-sm font-semibold text-slate-600 dark:text-slate-400 transition-all cursor-pointer"
         >
           <option value="">All Streams</option>
           <option value="CSE">Computer Science</option>
@@ -186,7 +186,7 @@ export default function Notes() {
         <select 
           value={yearFilter}
           onChange={(e) => setYearFilter(e.target.value)}
-          className="px-5 py-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary shadow-sm text-sm font-semibold text-slate-600 dark:text-slate-350 transition-all cursor-pointer"
+          className="px-5 py-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary shadow-sm text-sm font-semibold text-slate-600 dark:text-slate-400 transition-all cursor-pointer"
         >
           <option value="">All Academic Years</option>
           <option value="1">1st Year</option>
@@ -212,7 +212,7 @@ export default function Notes() {
                 <Card className="h-full flex flex-col justify-between hover:shadow-premium-xl transition-all duration-300 relative group overflow-hidden">
                   <div>
                     <div className="flex justify-between items-start gap-4 mb-4">
-                      <div className="w-11 h-11 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-705 rounded-xl flex items-center justify-center text-slate-450 shrink-0 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all shadow-sm">
+                      <div className="w-11 h-11 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-xl flex items-center justify-center text-slate-500 shrink-0 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all shadow-sm">
                         <FileText size={20} />
                       </div>
                       
@@ -240,13 +240,13 @@ export default function Notes() {
 
                   <div className="pt-4.5 border-t border-slate-100/90 dark:border-slate-800/80 flex items-center justify-between gap-4">
                     <div className="min-w-0 flex-1">
-                      <p className="text-[9px] text-slate-450 dark:text-slate-500 font-bold uppercase tracking-widest leading-none truncate">Filename</p>
+                      <p className="text-[9px] text-slate-500 dark:text-slate-500 font-bold uppercase tracking-widest leading-none truncate">Filename</p>
                       <p className="text-xs font-semibold text-slate-700 dark:text-slate-300 truncate mt-1">{note.fileName}</p>
                     </div>
 
                     <button 
                       onClick={() => handleDownloadStub(note.id)}
-                      className="px-4 py-2.5 bg-slate-900 hover:bg-black dark:bg-slate-850 dark:hover:bg-slate-750 text-white rounded-xl font-bold text-xs transition-colors flex items-center gap-1.5 shrink-0 cursor-pointer shadow-sm shadow-black/5 dark:shadow-none"
+                      className="px-4 py-2.5 bg-slate-900 hover:bg-black dark:bg-slate-900 dark:hover:bg-slate-800 text-white rounded-xl font-bold text-xs transition-colors flex items-center gap-1.5 shrink-0 cursor-pointer shadow-sm shadow-black/5 dark:shadow-none"
                     >
                       <Download size={12} />
                       <span>{note.downloadCount || 0}</span>
@@ -256,12 +256,12 @@ export default function Notes() {
               </motion.div>
             ))
           ) : (
-            <div className="col-span-full py-20 text-center bg-white dark:bg-slate-900 rounded-[32px] p-8 border border-dashed border-slate-205 dark:border-slate-800 flex flex-col items-center justify-center space-y-4 shadow-sm">
-              <div className="w-14 h-14 bg-slate-50 dark:bg-slate-850 text-slate-300 dark:text-slate-700 border border-slate-150 rounded-2xl flex items-center justify-center">
+            <div className="col-span-full py-20 text-center bg-white dark:bg-slate-900 rounded-[32px] p-8 border border-dashed border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center space-y-4 shadow-sm">
+              <div className="w-14 h-14 bg-slate-50 dark:bg-slate-900 text-slate-300 dark:text-slate-700 border border-slate-200 rounded-2xl flex items-center justify-center">
                 <BookOpen size={24} />
               </div>
               <div>
-                <p className="text-sm font-semibold text-slate-805 dark:text-white">Reference Resources Clear</p>
+                <p className="text-sm font-semibold text-slate-800 dark:text-white">Reference Resources Clear</p>
                 <p className="text-xs text-slate-400 mt-1">No shared manuals recorded under these parameters.</p>
               </div>
             </div>
@@ -279,14 +279,14 @@ export default function Notes() {
               exit={{ opacity: 0, scale: 0.96 }}
               className="bg-white dark:bg-slate-900 w-full max-w-lg rounded-[32px] overflow-hidden shadow-premium-xl border border-slate-100 dark:border-slate-800"
             >
-              <div className="p-6 lg:p-7 border-b border-slate-100 dark:border-slate-850 flex items-center justify-between">
+              <div className="p-6 lg:p-7 border-b border-slate-100 dark:border-slate-900 flex items-center justify-between">
                 <div className="space-y-0.5">
-                  <h2 className="text-xl font-bold font-display text-slate-905 dark:text-white">Share Resource Notes</h2>
+                  <h2 className="text-xl font-bold font-display text-slate-900 dark:text-white">Share Resource Notes</h2>
                   <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Help peers with quality references</p>
                 </div>
                 <button 
                   onClick={() => setShowUploadModal(false)} 
-                  className="p-1 text-slate-400 hover:text-slate-650 transition-colors font-bold text-2xl leading-none"
+                  className="p-1 text-slate-400 hover:text-slate-700 transition-colors font-bold text-2xl leading-none"
                 >
                   <X size={20} />
                 </button>
@@ -300,7 +300,7 @@ export default function Notes() {
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
                     placeholder="e.g. Operating Systems Final Cheat Sheet"
-                    className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-705 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-900 dark:text-white font-medium transition-all"
+                    className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-900 dark:text-white font-medium transition-all"
                   />
                 </div>
                 
@@ -310,7 +310,7 @@ export default function Notes() {
                     <select 
                       value={branch}
                       onChange={(e) => setBranch(e.target.value as any)}
-                      className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-905 dark:text-white transition-all font-semibold cursor-pointer"
+                      className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all font-semibold cursor-pointer"
                     >
                       <option value="CSE">CSE</option>
                       <option value="IT">IT</option>
@@ -324,7 +324,7 @@ export default function Notes() {
                     <select 
                       value={year}
                       onChange={(e) => setYear(e.target.value as any)}
-                      className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-905 dark:text-white transition-all font-semibold cursor-pointer"
+                      className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all font-semibold cursor-pointer"
                     >
                       <option value="1">1st Year</option>
                       <option value="2">2nd Year</option>
@@ -341,7 +341,7 @@ export default function Notes() {
                     onChange={(e) => setDesc(e.target.value)}
                     placeholder="Provide details about the topics covered, syllabus specifications, or reference textbook units..."
                     rows={3}
-                    className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-705 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm resize-none text-slate-900 dark:text-white font-medium transition-all"
+                    className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm resize-none text-slate-900 dark:text-white font-medium transition-all"
                   />
                 </div>
 
@@ -356,14 +356,14 @@ export default function Notes() {
                     className={`border-2 border-dashed rounded-2xl p-6 text-center cursor-pointer flex flex-col items-center justify-center space-y-3 transition-all ${
                       isDragOver 
                         ? 'bg-blue-500/10 border-secondary' 
-                        : 'bg-slate-50/50 dark:bg-slate-850/50 border-slate-200 dark:border-slate-800 hover:border-slate-350 dark:hover:border-slate-700'
+                        : 'bg-slate-50/50 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 hover:border-slate-400 dark:hover:border-slate-700'
                     }`}
                   >
                     <UploadCloud className={`w-8 h-8 ${isDragOver ? 'text-secondary animate-bounce' : 'text-slate-400'}`} />
                     <p className="text-xs font-semibold text-slate-700 dark:text-slate-300">
                       {fileName ? `File Selected: ${fileName}` : 'Drag and drop your file here, or click to browse'}
                     </p>
-                    <p className="text-[10px] text-slate-405 dark:text-slate-500 font-medium">Supports PDF, DOCX, TXT up to 10MB</p>
+                    <p className="text-[10px] text-slate-400 dark:text-slate-500 font-medium">Supports PDF, DOCX, TXT up to 10MB</p>
                     <input 
                       type="file" 
                       ref={fileInputRef}
@@ -380,7 +380,7 @@ export default function Notes() {
                   className={`w-full py-4 rounded-2xl font-bold transition-all shadow-lg text-xs font-mono uppercase tracking-widest mt-2 cursor-pointer ${
                     fileName 
                       ? 'bg-secondary hover:bg-blue-700 text-white shadow-blue-500/10' 
-                      : 'bg-slate-100 text-slate-400 border border-slate-200 dark:bg-slate-850 dark:border-slate-800 cursor-not-allowed shadow-none'
+                      : 'bg-slate-100 text-slate-400 border border-slate-200 dark:bg-slate-900 dark:border-slate-800 cursor-not-allowed shadow-none'
                   }`}
                 >
                   Post Resource

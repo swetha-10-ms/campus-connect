@@ -30,7 +30,7 @@ export default function Navbar({ user, onLogout }: NavbarProps) {
     <nav className={`fixed top-0 left-0 right-0 h-16 z-50 flex items-center px-6 justify-between transition-all duration-300 ${
       isLanding && !user 
         ? 'bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-100 dark:border-slate-800/50' 
-        : 'bg-white/90 dark:bg-slate-905/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800/80 shadow-premium'
+        : 'bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800/80 shadow-premium'
     }`}>
       <Link to={user ? "/home" : "/"} className="flex items-center gap-2.5">
         <div className="w-9 h-9 bg-gradient-to-tr from-secondary to-pink-500 rounded-xl flex items-center justify-center shadow-lg shadow-secondary/25 dark:shadow-none">
@@ -42,7 +42,7 @@ export default function Navbar({ user, onLogout }: NavbarProps) {
       <div className="flex items-center gap-2 md:gap-4">
         <button
           onClick={toggleTheme}
-          className="p-2 text-slate-400 hover:text-secondary hover:bg-slate-50 dark:hover:bg-slate-805 rounded-xl transition-all"
+          className="p-2 text-slate-400 hover:text-secondary hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl transition-all"
           title={theme === 'light' ? 'Switch to Dark Mode' : 'Switch to Light Mode'}
         >
           {theme === 'light' ? <Moon size={18} /> : <Sun size={18} />}
@@ -67,12 +67,12 @@ export default function Navbar({ user, onLogout }: NavbarProps) {
                 <Link 
                   to="/profile" 
                   onClick={() => setShowMenu(false)}
-                  className="w-full px-4 py-3 text-left flex items-center gap-3 hover:bg-slate-50 dark:hover:bg-slate-750 text-slate-700 dark:text-slate-200 transition-colors"
+                  className="w-full px-4 py-3 text-left flex items-center gap-3 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition-colors"
                 >
                   <UserIcon size={16} className="text-secondary" />
                   <span className="text-sm font-bold">Profile Settings</span>
                 </Link>
-                <div className="h-px bg-slate-100 dark:bg-slate-705 my-2" />
+                <div className="h-px bg-slate-100 dark:bg-slate-700 my-2" />
                 <button
                   onClick={() => {
                     setShowMenu(false);

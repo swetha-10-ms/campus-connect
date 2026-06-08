@@ -59,7 +59,7 @@ export default function Dashboard() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         
         {/* Welcome Block */}
-        <div className="lg:col-span-8 flex flex-col justify-between p-8 bg-gradient-to-tr from-slate-900 to-slate-950 dark:from-slate-905 dark:to-slate-950 rounded-[32px] text-white shadow-premium relative overflow-hidden group border border-slate-800">
+        <div className="lg:col-span-8 flex flex-col justify-between p-8 bg-gradient-to-tr from-slate-900 to-slate-950 dark:from-slate-900 dark:to-slate-950 rounded-[32px] text-white shadow-premium relative overflow-hidden group border border-slate-800">
           <div className="absolute top-0 right-0 w-80 h-80 bg-secondary/15 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2 animate-soft-pulse pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-80 h-80 bg-accent/10 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2 animate-soft-pulse-delayed pointer-events-none" />
           
@@ -82,7 +82,7 @@ export default function Dashboard() {
           <div className="relative z-10 flex flex-wrap gap-x-8 gap-y-4 pt-10 border-t border-slate-800 mt-8 text-xs font-mono text-slate-400">
             <div>
               <span className="text-slate-500">ID REGISTRY /</span>{' '}
-              <span className="text-slate-205 font-semibold text-white uppercase">{user?.rollNumber || user?.email?.split('@')[0] || '2022CS101'}</span>
+              <span className="text-slate-200 font-semibold text-white uppercase">{user?.rollNumber || user?.email?.split('@')[0] || '2022CS101'}</span>
             </div>
             <div>
               <span className="text-slate-500">ACCOUNT TYPE /</span>{' '}
@@ -157,20 +157,20 @@ export default function Dashboard() {
               </div>
 
               <div className="space-y-3.5 text-xs">
-                <div className="flex justify-between items-center pb-3 border-b border-slate-100/50 dark:border-slate-850">
+                <div className="flex justify-between items-center pb-3 border-b border-slate-100/50 dark:border-slate-900">
                   <span className="text-slate-400 dark:text-slate-500 font-semibold">Active Mentor Status</span>
                   <span className="px-2.5 py-1 bg-green-500/10 text-emerald-600 rounded-full font-bold uppercase tracking-wider text-[10px]">{profile?.status || 'Active'}</span>
                 </div>
                 {profile?.company && (
-                  <div className="flex justify-between items-center pb-3 border-b border-slate-100/50 dark:border-slate-850">
+                  <div className="flex justify-between items-center pb-3 border-b border-slate-100/50 dark:border-slate-900">
                     <span className="text-slate-400 dark:text-slate-500 font-semibold">Affiliated Company</span>
-                    <span className="font-bold text-slate-805 dark:text-white">{profile.company}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{profile.company}</span>
                   </div>
                 )}
                 {profile?.role && (
                   <div className="flex justify-between items-center">
                     <span className="text-slate-400 dark:text-slate-500 font-semibold">Current Role</span>
-                    <span className="font-bold text-slate-805 dark:text-white">{profile.role}</span>
+                    <span className="font-bold text-slate-800 dark:text-white">{profile.role}</span>
                   </div>
                 )}
               </div>
@@ -192,8 +192,8 @@ export default function Dashboard() {
               {recentChats.length > 0 ? (
                 recentChats.map((chat) => (
                   <Link key={chat.userId} to="/networking" className="group">
-                    <div className="flex items-center gap-4 p-4 rounded-2xl bg-slate-100/40 dark:bg-slate-800/30 border border-slate-200/40 dark:border-slate-800/45 group-hover:bg-white dark:group-hover:bg-slate-800 group-hover:border-blue-105 dark:group-hover:border-blue-900 group-hover:shadow-lg transition-all duration-300">
-                      <div className="w-10 h-10 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-700 rounded-xl flex items-center justify-center text-secondary dark:text-blue-450 shadow-sm shrink-0 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all">
+                    <div className="flex items-center gap-4 p-4 rounded-2xl bg-slate-100/40 dark:bg-slate-800/30 border border-slate-200/40 dark:border-slate-800/45 group-hover:bg-white dark:group-hover:bg-slate-800 group-hover:border-blue-100 dark:group-hover:border-blue-900 group-hover:shadow-lg transition-all duration-300">
+                      <div className="w-10 h-10 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-700 rounded-xl flex items-center justify-center text-secondary dark:text-blue-400 shadow-sm shrink-0 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all">
                         <UserIcon size={18} />
                       </div>
                       <div className="flex-1 min-w-0">
@@ -206,7 +206,7 @@ export default function Dashboard() {
                 ))
               ) : (
                 <div className="col-span-2 py-10 text-center flex flex-col items-center justify-center space-y-3 bg-slate-50 dark:bg-slate-900/30 rounded-2xl border border-dashed border-slate-200 dark:border-slate-800">
-                  <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-850 flex items-center justify-center text-slate-400">
+                  <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-900 flex items-center justify-center text-slate-400">
                     <MessageSquare size={18} />
                   </div>
                   <div>

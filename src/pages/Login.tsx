@@ -47,8 +47,8 @@ export default function Login({ onLogin }: LoginProps) {
           <div className="w-12 h-12 bg-gradient-to-tr from-secondary to-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-secondary/25">
             <GraduationCap className="text-white" size={24} />
           </div>
-          <h1 className="text-2xl font-bold font-display text-slate-905 dark:text-white tracking-tight">Welcome back</h1>
-          <p className="text-slate-400 dark:text-slate-505 text-xs mt-1 font-semibold">Sign in to your professional campus dashboard</p>
+          <h1 className="text-2xl font-bold font-display text-slate-900 dark:text-white tracking-tight">Welcome back</h1>
+          <p className="text-slate-400 dark:text-slate-500 text-xs mt-1 font-semibold">Sign in to your professional campus dashboard</p>
         </div>
 
         <div className="flex gap-2 mb-6 p-1 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700/50">
@@ -72,7 +72,7 @@ export default function Login({ onLogin }: LoginProps) {
 
         <form onSubmit={handleLogin} className="space-y-4">
           <div className="space-y-1">
-            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-505 uppercase tracking-widest">Email / Roll Number</label>
+            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Email / Roll Number</label>
             <input
               type="text"
               value={email}
@@ -82,7 +82,7 @@ export default function Login({ onLogin }: LoginProps) {
             />
           </div>
           <div className="space-y-1">
-            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-505 uppercase tracking-widest">Password</label>
+            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Password</label>
             <input
               type="password"
               value={password}
@@ -109,7 +109,7 @@ export default function Login({ onLogin }: LoginProps) {
           <p className="text-xs text-slate-600 dark:text-slate-300">Password: <span className="font-semibold">password</span></p>
         </div>
 
-        <p className="text-center mt-6 text-xs text-slate-405 dark:text-slate-400 font-semibold">
+        <p className="text-center mt-6 text-xs text-slate-400 dark:text-slate-400 font-semibold">
           Don't have an account?{' '}
           <Link to="/signup" className="text-secondary dark:text-secondary font-bold hover:underline">
             Sign up
