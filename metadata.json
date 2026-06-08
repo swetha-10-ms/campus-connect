@@ -1,0 +1,6 @@
+{
+  "name": "Campus Connect",
+  "description": "A campus-based networking platform for students, seniors, and alumni to interact, share opportunities, and message each other.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
