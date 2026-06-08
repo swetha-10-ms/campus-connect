@@ -57,7 +57,7 @@ export default function Signup({ onLogin }: SignupProps) {
           <div className="w-12 h-12 bg-gradient-to-tr from-secondary to-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-secondary/25">
             <GraduationCap className="text-white" size={24} />
           </div>
-          <h1 className="text-2xl font-bold font-display text-slate-905 dark:text-white tracking-tight">Join Campus Connect</h1>
+          <h1 className="text-2xl font-bold font-display text-slate-900 dark:text-white tracking-tight">Join Campus Connect</h1>
           <p className="text-slate-400 dark:text-slate-500 text-xs mt-1 font-semibold">Create your professional profile and begin networking</p>
         </div>
 
@@ -65,7 +65,7 @@ export default function Signup({ onLogin }: SignupProps) {
           <button
             onClick={() => setRole('student')}
             className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all ${
-              role === 'student' ? 'bg-white dark:bg-slate-700 text-secondary dark:text-secondary shadow-sm' : 'text-slate-400 dark:text-slate-505 hover:text-slate-700 dark:hover:text-gray-250'
+              role === 'student' ? 'bg-white dark:bg-slate-700 text-secondary dark:text-secondary shadow-sm' : 'text-slate-400 dark:text-slate-500 hover:text-slate-700 dark:hover:text-gray-200'
             }`}
           >
             Student
@@ -73,7 +73,7 @@ export default function Signup({ onLogin }: SignupProps) {
           <button
             onClick={() => setRole('senior')}
             className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all ${
-              role === 'senior' ? 'bg-white dark:bg-slate-700 text-secondary dark:text-secondary shadow-sm' : 'text-slate-400 dark:text-slate-550 hover:text-slate-700 dark:hover:text-gray-250'
+              role === 'senior' ? 'bg-white dark:bg-slate-700 text-secondary dark:text-secondary shadow-sm' : 'text-slate-400 dark:text-slate-500 hover:text-slate-700 dark:hover:text-gray-200'
             }`}
           >
             Senior / Alumni
@@ -82,42 +82,42 @@ export default function Signup({ onLogin }: SignupProps) {
 
         <form onSubmit={handleSignup} className="space-y-4">
           <div className="space-y-1">
-            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-505 uppercase tracking-widest">Full Name</label>
+            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Full Name</label>
             <input
               type="text"
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-205 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
+              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
               placeholder="e.g. Rahul Sharma"
             />
           </div>
           <div className="space-y-1">
-            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-550 uppercase tracking-widest">Email / Login ID</label>
+            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Email / Login ID</label>
             <input
               type="text"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-205 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
+              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
               placeholder="Enter your email or login ID"
             />
           </div>
           <div className="space-y-1">
-            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-550 uppercase tracking-widest">Roll Number / Registration ID</label>
+            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Roll Number / Registration ID</label>
             <input
               type="text"
               value={rollNumber}
               onChange={(e) => setRollNumber(e.target.value)}
-              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-205 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
+              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
               placeholder="e.g. 2022CS101"
             />
           </div>
           <div className="space-y-1">
-            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-550 uppercase tracking-widest">Password</label>
+            <label className="block text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Password</label>
             <input
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-205 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
+              className="w-full px-4.5 py-3 bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all placeholder:text-slate-400 font-semibold"
               placeholder="••••••••"
             />
           </div>
@@ -133,7 +133,7 @@ export default function Signup({ onLogin }: SignupProps) {
           </button>
         </form>
 
-        <p className="text-center mt-6 text-xs text-slate-405 dark:text-slate-500 font-semibold">
+        <p className="text-center mt-6 text-xs text-slate-400 dark:text-slate-500 font-semibold">
           Already have an account?{' '}
           <Link to="/login" className="text-secondary dark:text-secondary font-bold hover:underline">
             Sign in

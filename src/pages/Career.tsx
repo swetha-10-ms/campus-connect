@@ -95,11 +95,11 @@ export default function Career() {
         <select 
           value={typeFilter}
           onChange={(e) => setTypeFilter(e.target.value)}
-          className="px-6 py-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary shadow-sm text-sm font-semibold text-slate-600 dark:text-slate-350 transition-all cursor-pointer"
+          className="px-6 py-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary shadow-sm text-sm font-semibold text-slate-600 dark:text-slate-400 transition-all cursor-pointer"
         >
           <option value="">All Types</option>
-          <option value="Job font-bold">Full-time Jobs</option>
-          <option value="Internship font-bold">Internships</option>
+          <option value="Job">Full-time Jobs</option>
+          <option value="Internship">Internships</option>
         </select>
       </div>
 
@@ -125,7 +125,7 @@ export default function Career() {
                         </h3>
                         
                         <div className="flex flex-wrap items-center gap-2">
-                          <span className="inline-flex items-center gap-1 text-[9px] font-bold text-secondary dark:text-blue-400 bg-blue-50/70 dark:bg-blue-900/40 px-2.5 py-0.5 rounded-md uppercase tracking-wider border border-blue-105/30">
+                          <span className="inline-flex items-center gap-1 text-[9px] font-bold text-secondary dark:text-blue-400 bg-blue-50/70 dark:bg-blue-900/40 px-2.5 py-0.5 rounded-md uppercase tracking-wider border border-blue-100/30">
                             <Building size={10} />
                             {job.company}
                           </span>
@@ -134,13 +134,13 @@ export default function Career() {
                             via {job.authorName}
                           </span>
                           <span className="text-slate-300 dark:text-slate-700 select-none">•</span>
-                          <span className="inline-flex items-center text-[9px] font-bold text-indigo-650 bg-indigo-50 dark:bg-indigo-900/35 px-2.5 py-0.5 rounded-md uppercase tracking-wider">
+                          <span className="inline-flex items-center text-[9px] font-bold text-indigo-700 bg-indigo-50 dark:bg-indigo-900/35 px-2.5 py-0.5 rounded-md uppercase tracking-wider">
                             {job.type}
                           </span>
                         </div>
                       </div>
                       
-                      <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-705 rounded-xl flex items-center justify-center text-slate-400 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all shadow-sm shrink-0">
+                      <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-xl flex items-center justify-center text-slate-400 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all shadow-sm shrink-0">
                         <Briefcase size={18} />
                       </div>
                     </div>
@@ -151,7 +151,7 @@ export default function Career() {
                   </div>
 
                   <div className="pt-5 mt-6 border-t border-slate-100/80 dark:border-slate-800/80 flex items-center justify-between gap-4">
-                    <span className="inline-flex items-center gap-1 text-[10px] text-slate-405 dark:text-slate-500 font-bold uppercase tracking-widest leading-none">
+                    <span className="inline-flex items-center gap-1 text-[10px] text-slate-400 dark:text-slate-500 font-bold uppercase tracking-widest leading-none">
                       <Calendar size={11} className="text-slate-400" />
                       {new Date(job.timestamp).toLocaleDateString()}
                     </span>
@@ -176,12 +176,12 @@ export default function Career() {
               </motion.div>
             ))
           ) : (
-            <div className="col-span-2 py-20 text-center flex flex-col items-center justify-center space-y-4 bg-white dark:bg-slate-900 rounded-[32px] p-8 border border-dashed border-slate-205 dark:border-slate-800 shadow-sm">
-              <div className="w-14 h-14 bg-slate-50 dark:bg-slate-850 text-slate-300 dark:text-slate-700 border border-slate-150 rounded-2xl flex items-center justify-center">
+            <div className="col-span-2 py-20 text-center flex flex-col items-center justify-center space-y-4 bg-white dark:bg-slate-900 rounded-[32px] p-8 border border-dashed border-slate-200 dark:border-slate-800 shadow-sm">
+              <div className="w-14 h-14 bg-slate-50 dark:bg-slate-900 text-slate-300 dark:text-slate-700 border border-slate-200 rounded-2xl flex items-center justify-center">
                 <Search size={22} />
               </div>
               <div>
-                <p className="text-sm font-semibold text-slate-805 dark:text-white">Opportunities Clear</p>
+                <p className="text-sm font-semibold text-slate-800 dark:text-white">Opportunities Clear</p>
                 <p className="text-xs text-slate-400 mt-1">No vacancies recorded matching your filter parameters.</p>
               </div>
             </div>
@@ -199,14 +199,14 @@ export default function Career() {
               exit={{ opacity: 0, scale: 0.96 }}
               className="bg-white dark:bg-slate-900 w-full max-w-lg rounded-[32px] overflow-hidden shadow-premium-xl border border-slate-100 dark:border-slate-800"
             >
-              <div className="p-6 lg:p-7 border-b border-slate-100 dark:border-slate-850 flex items-center justify-between">
+              <div className="p-6 lg:p-7 border-b border-slate-100 dark:border-slate-900 flex items-center justify-between">
                 <div className="space-y-0.5">
                   <h2 className="text-xl font-bold font-display text-slate-900 dark:text-white">Post Opportunity</h2>
                   <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Academics referral circle</p>
                 </div>
                 <button 
                   onClick={() => setShowPostingModal(false)} 
-                  className="p-1 text-slate-400 hover:text-slate-650 transition-colors font-bold text-2xl leading-none"
+                  className="p-1 text-slate-400 hover:text-slate-700 transition-colors font-bold text-2xl leading-none"
                 >
                   <X size={20} />
                 </button>
@@ -241,7 +241,7 @@ export default function Career() {
                     <select 
                       value={jobType}
                       onChange={(e) => setJobType(e.target.value as any)}
-                      className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-905 dark:text-white transition-all font-semibold cursor-pointer"
+                      className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary text-sm text-slate-900 dark:text-white transition-all font-semibold cursor-pointer"
                     >
                       <option value="Job">Full-time Job</option>
                       <option value="Internship">Internship</option>

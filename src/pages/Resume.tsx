@@ -214,7 +214,7 @@ export default function Resume() {
       
       {/* Header */}
       <div className="space-y-1.5 pb-2 border-b border-slate-100 dark:border-slate-800">
-        <h1 className="text-2xl lg:text-3xl font-display font-black text-slate-905 dark:text-white tracking-tight">AI Resume Checker</h1>
+        <h1 className="text-2xl lg:text-3xl font-display font-black text-slate-900 dark:text-white tracking-tight">AI Resume Checker</h1>
         <p className="text-sm text-slate-500 dark:text-slate-400">Instantly evaluate structural alignment, identify skill clusters, and receive job recommendations.</p>
       </div>
 
@@ -229,7 +229,7 @@ export default function Resume() {
           >
             <div className="space-y-5 mt-2">
               <div className="flex justify-between items-center bg-slate-50 dark:bg-slate-800/40 p-3 rounded-2xl border border-slate-100/50 dark:border-slate-800/50">
-                <span className="text-[10px] uppercase font-bold text-slate-400 dark:text-slate-550 leading-none">Accepted formats PDF, DOCX, TXT</span>
+                <span className="text-[10px] uppercase font-bold text-slate-400 dark:text-slate-500 leading-none">Accepted formats PDF, DOCX, TXT</span>
                 
                 <label className={`cursor-pointer text-white hover:bg-blue-700 bg-secondary px-3.5 py-2.5 rounded-xl transition-all shadow-sm shadow-blue-100 dark:shadow-none text-[11px] font-bold flex items-center gap-1.5 leading-none shrink-0 border border-transparent ${isReading ? 'opacity-50 pointer-events-none' : ''}`}>
                   <Upload size={13} />
@@ -242,7 +242,7 @@ export default function Resume() {
                 placeholder="Paste your professional highlights, academic achievements, projects, or list of completed internships here..."
                 value={resumeText}
                 onChange={(e) => setResumeText(e.target.value)}
-                className="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800/55 border border-slate-205 dark:border-slate-800 text-slate-900 dark:text-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary h-96 resize-none transition-all text-xs font-semibold placeholder:text-slate-400"
+                className="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800/55 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary h-96 resize-none transition-all text-xs font-semibold placeholder:text-slate-400"
               />
               
               <button
@@ -270,7 +270,7 @@ export default function Resume() {
               </button>
 
               {error && (
-                <div className="p-4 bg-red-50 dark:bg-red-950/20 border border-red-101 dark:border-red-900/30 rounded-2xl flex gap-3 text-red-600 dark:text-red-400 text-xs font-medium">
+                <div className="p-4 bg-red-50 dark:bg-red-950/20 border border-red-100 dark:border-red-900/30 rounded-2xl flex gap-3 text-red-600 dark:text-red-400 text-xs font-medium">
                   <AlertCircle size={16} className="shrink-0" />
                   {error}
                 </div>
@@ -291,8 +291,8 @@ export default function Resume() {
                 className="space-y-6"
               >
                 {infoMessage && (
-                  <div className="p-4 bg-blue-500/5 dark:bg-blue-900/10 border border-secondary/15 dark:border-secondary/10 text-secondary dark:text-blue-450 rounded-2xl text-xs font-medium flex items-center gap-2.5">
-                    <Sparkles size={16} className="text-secondary dark:text-cyan-405 shrink-0" />
+                  <div className="p-4 bg-blue-500/5 dark:bg-blue-900/10 border border-secondary/15 dark:border-secondary/10 text-secondary dark:text-blue-400 rounded-2xl text-xs font-medium flex items-center gap-2.5">
+                    <Sparkles size={16} className="text-secondary dark:text-cyan-400 shrink-0" />
                     <span>{infoMessage}</span>
                   </div>
                 )}
@@ -306,12 +306,12 @@ export default function Resume() {
                     <div>
                       <span className="text-secondary dark:text-cyan-400 font-extrabold text-[10px] uppercase tracking-[0.2em] block mb-2 leading-none">Target Career Profile</span>
                       <h3 className="text-2xl lg:text-3xl font-display font-black text-slate-900 dark:text-white leading-tight tracking-tight">{suggestion.role}</h3>
-                      <p className="text-slate-505 dark:text-slate-400 text-xs mt-3 leading-relaxed">{suggestion.reason}</p>
+                      <p className="text-slate-500 dark:text-slate-400 text-xs mt-3 leading-relaxed">{suggestion.reason}</p>
                     </div>
 
                     {/* Skill cluster tags */}
                     <div className="space-y-4">
-                      <h4 className="flex items-center gap-2 text-[10px] font-bold text-slate-400 dark:text-slate-550 uppercase tracking-widest leading-none">
+                      <h4 className="flex items-center gap-2 text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest leading-none">
                         <Target size={13} />
                         Core Identified Clusters
                       </h4>
@@ -319,7 +319,7 @@ export default function Resume() {
                         {suggestion.skills.map((skill, i) => (
                           <span 
                             key={i}
-                            className="px-3 py-1.5 bg-slate-50 dark:bg-slate-850 text-slate-705 dark:text-slate-205 border border-slate-100 dark:border-slate-800 rounded-xl text-[10px] font-bold uppercase tracking-wider shadow-inner"
+                            className="px-3 py-1.5 bg-slate-50 dark:bg-slate-900 text-slate-700 dark:text-slate-200 border border-slate-100 dark:border-slate-800 rounded-xl text-[10px] font-bold uppercase tracking-wider shadow-inner"
                           >
                             {skill}
                           </span>
@@ -329,7 +329,7 @@ export default function Resume() {
 
                     {/* Quality improvement recommendation list */}
                     <div className="space-y-4">
-                      <h4 className="flex items-center gap-2 text-[10px] font-bold text-slate-400 dark:text-slate-550 uppercase tracking-widest leading-none">
+                      <h4 className="flex items-center gap-2 text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest leading-none">
                         <Lightbulb size={13} />
                         Structural Improvements
                       </h4>
@@ -344,18 +344,18 @@ export default function Resume() {
                     </div>
 
                     {/* Target Roles with Briefing */}
-                    <div className="space-y-4 pt-4 border-t border-slate-100/85 dark:border-slate-850">
-                      <h4 className="flex items-center gap-2 text-[10px] font-bold text-slate-400 dark:text-slate-550 uppercase tracking-widest leading-none">
+                    <div className="space-y-4 pt-4 border-t border-slate-100/85 dark:border-slate-900">
+                      <h4 className="flex items-center gap-2 text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest leading-none">
                         <Briefcase size={13} className="text-secondary" />
                         Aspirational Openings Fit
                       </h4>
                       <div className="grid grid-cols-1 gap-3">
                         {suggestion.jobRecommendations.map((job, i) => (
-                          <div key={i} className="flex items-start gap-3.5 p-4 bg-blue-50/40 dark:bg-blue-950/15 rounded-2xl border border-blue-101/45 dark:border-blue-900/20 self-stretch">
+                          <div key={i} className="flex items-start gap-3.5 p-4 bg-blue-50/40 dark:bg-blue-950/15 rounded-2xl border border-blue-100/45 dark:border-blue-900/20 self-stretch">
                             <div className="w-6 h-6 bg-secondary text-white rounded-lg flex items-center justify-center shrink-0 text-[10px] font-bold">
                               {i + 1}
                             </div>
-                            <p className="text-xs font-semibold text-slate-705 dark:text-slate-200 leading-relaxed mt-0.5">{job}</p>
+                            <p className="text-xs font-semibold text-slate-700 dark:text-slate-200 leading-relaxed mt-0.5">{job}</p>
                           </div>
                         ))}
                       </div>
@@ -365,7 +365,7 @@ export default function Resume() {
               </motion.div>
             ) : (
               <Card className="h-full flex flex-col items-center justify-center p-12 text-center bg-slate-50/20 dark:bg-slate-900/20 border-dashed border-2 border-slate-200 dark:border-slate-800 rounded-[32px] shadow-sm">
-                <div className="w-16 h-16 bg-white dark:bg-slate-850 rounded-2xl border border-slate-100 dark:border-slate-800 flex items-center justify-center text-slate-350 dark:text-slate-650 mb-7 shadow-sm overflow-hidden relative group">
+                <div className="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-800 flex items-center justify-center text-slate-400 dark:text-slate-700 mb-7 shadow-sm overflow-hidden relative group">
                   <motion.div 
                     animate={isAnalyzing ? { y: [0, 20, 0] } : {}}
                     transition={{ repeat: Infinity, duration: 2 }}

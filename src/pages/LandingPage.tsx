@@ -94,7 +94,7 @@ export default function LandingPage() {
               transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
               className="absolute -top-6 -left-6 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-premium border border-slate-100/80 dark:border-slate-700/80 flex items-center gap-3"
             >
-              <div className="w-10 h-10 bg-emerald-100 dark:bg-emerald-950/45 rounded-xl flex items-center justify-center text-emerald-650 shrink-0">
+              <div className="w-10 h-10 bg-emerald-100 dark:bg-emerald-950/45 rounded-xl flex items-center justify-center text-emerald-700 shrink-0">
                 <Briefcase size={20} />
               </div>
               <div>
@@ -241,7 +241,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-3xl font-display font-extrabold text-slate-900 dark:text-white mb-4">Lauded by Active Students</h2>
-            <div className="flex justify-center gap-1 text-amber-450 dark:text-amber-400">
+            <div className="flex justify-center gap-1 text-amber-500 dark:text-amber-400">
               {[1, 2, 3, 4, 5].map(i => <Star key={i} fill="currentColor" size={16} />)}
             </div>
           </div>
@@ -286,7 +286,7 @@ export default function LandingPage() {
               </Link>
               <Link
                 to="/login"
-                className="px-8 py-4 bg-transparent text-white border border-slate-750 hover:bg-slate-800 rounded-2xl font-bold transition-all"
+                className="px-8 py-4 bg-transparent text-white border border-slate-800 hover:bg-slate-800 rounded-2xl font-bold transition-all"
               >
                 Sign In
               </Link>
@@ -304,7 +304,7 @@ export default function LandingPage() {
                 <div className="w-8 h-8 bg-secondary rounded-lg flex items-center justify-center">
                   <GraduationCap className="text-white" size={18} />
                 </div>
-                <span className="text-xl font-bold font-display text-slate-905 dark:text-white">Campus<span className="text-secondary">Connect</span></span>
+                <span className="text-xl font-bold font-display text-slate-900 dark:text-white">Campus<span className="text-secondary">Connect</span></span>
               </div>
               <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
                 Empowering college cohorts through durable networking, mentoring registries, and AI job analyzers.
@@ -341,7 +341,7 @@ export default function LandingPage() {
               <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-3">
                 Main Campus Center Block, <br/>Tech University, India.
               </p>
-              <p className="text-sm font-semibold text-slate-700 dark:text-slate-350">support@campusconnect.edu</p>
+              <p className="text-sm font-semibold text-slate-700 dark:text-slate-400">support@campusconnect.edu</p>
             </div>
           </div>
           
@@ -367,11 +367,11 @@ function FeatureCard({ icon, title, description, bgGlow }: { icon: ReactNode; ti
     >
       <div className={`absolute -top-12 -right-12 w-32 h-32 bg-gradient-to-br ${bgGlow} rounded-full blur-2xl opacity-50 group-hover:opacity-100 transition-opacity duration-500`} />
       <div className="relative z-10 space-y-5">
-        <div className="w-12 h-12 bg-slate-50 dark:bg-slate-800/60 rounded-xl flex items-center justify-center shadow-sm border border-slate-100/65 dark:border-slate-750/65">
+        <div className="w-12 h-12 bg-slate-50 dark:bg-slate-800/60 rounded-xl flex items-center justify-center shadow-sm border border-slate-100/65 dark:border-slate-800/65">
           {icon}
         </div>
         <h3 className="text-lg font-bold font-display text-slate-900 dark:text-white tracking-tight">{title}</h3>
-        <p className="text-sm text-slate-500 dark:text-slate-405 leading-relaxed">{description}</p>
+        <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">{description}</p>
       </div>
     </motion.div>
   );
@@ -389,7 +389,7 @@ function StatItem({ value, label }: { value: string; label: string }) {
   return (
     <div className="space-y-1">
       <p className="text-3xl lg:text-4.5xl font-display font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-100 to-slate-400 tracking-tight">{value}</p>
-      <p className="text-slate-450 text-[10px] uppercase font-bold tracking-widest">{label}</p>
+      <p className="text-slate-500 text-[10px] uppercase font-bold tracking-widest">{label}</p>
     </div>
   );
 }
@@ -397,7 +397,7 @@ function StatItem({ value, label }: { value: string; label: string }) {
 function StepItem({ number, title, description }: { number: string; title: string; description: string }) {
   return (
     <div className="text-center relative space-y-4">
-      <div className="w-14 h-14 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-750 rounded-2xl flex items-center justify-center mx-auto relative z-10 shadow-premium">
+      <div className="w-14 h-14 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl flex items-center justify-center mx-auto relative z-10 shadow-premium">
         <span className="text-base font-display font-bold text-secondary dark:text-cyan-400">{number}</span>
       </div>
       <h3 className="text-base font-bold text-slate-900 dark:text-white font-display tracking-tight">{title}</h3>
@@ -411,7 +411,7 @@ function TestimonialCard({ quote, author, role }: { quote: string; author: strin
     <div className="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-100 dark:border-slate-800/80 shadow-premium hover:shadow-premium-xl transition-all duration-300 flex flex-col justify-between">
       <p className="text-slate-600 dark:text-slate-400 italic text-sm leading-relaxed mb-6">"{quote}"</p>
       <div className="flex items-center gap-3">
-        <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-705 rounded-xl flex items-center justify-center text-secondary font-black text-xs shrink-0 select-none">
+        <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-xl flex items-center justify-center text-secondary font-black text-xs shrink-0 select-none">
           {author[0]}
         </div>
         <div>
@@ -425,7 +425,7 @@ function TestimonialCard({ quote, author, role }: { quote: string; author: strin
 
 function SocialIcon({ icon }: { icon: ReactNode }) {
   return (
-    <a href="#" className="w-9 h-9 bg-slate-50 dark:bg-slate-850 rounded-xl flex items-center justify-center text-slate-400 dark:text-slate-500 hover:bg-secondary hover:text-white hover:border-transparent border border-slate-200/50 dark:border-slate-800/80 transition-all shadow-sm">
+    <a href="#" className="w-9 h-9 bg-slate-50 dark:bg-slate-900 rounded-xl flex items-center justify-center text-slate-400 dark:text-slate-500 hover:bg-secondary hover:text-white hover:border-transparent border border-slate-200/50 dark:border-slate-800/80 transition-all shadow-sm">
       {icon}
     </a>
   );

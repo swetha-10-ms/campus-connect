@@ -106,7 +106,7 @@ export default function Networking() {
               <select 
                 value={branchFilter}
                 onChange={(e) => setBranchFilter(e.target.value)}
-                className="px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-905 dark:text-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary transition-all font-semibold text-sm cursor-pointer"
+                className="px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary transition-all font-semibold text-sm cursor-pointer"
               >
                 <option value="">All Streams</option>
                 <option value="CSE">CSE</option>
@@ -118,7 +118,7 @@ export default function Networking() {
               <select 
                 value={yearFilter}
                 onChange={(e) => setYearFilter(e.target.value)}
-                className="px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-905 dark:text-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary transition-all font-semibold text-sm cursor-pointer"
+                className="px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/15 focus:border-secondary transition-all font-semibold text-sm cursor-pointer"
               >
                 <option value="">All Academic Years</option>
                 <option value="1">1st Year</option>
@@ -152,7 +152,7 @@ export default function Networking() {
                     <Card className="h-full flex flex-col justify-between hover:shadow-premium-xl transition-all duration-300">
                       <div>
                         <div className="flex justify-between items-start gap-4 mb-4">
-                          <div className="w-12 h-12 bg-slate-50 dark:bg-slate-800/80 border border-slate-100 dark:border-slate-705 rounded-2xl flex items-center justify-center text-secondary dark:text-blue-450 shadow-sm shrink-0">
+                          <div className="w-12 h-12 bg-slate-50 dark:bg-slate-800/80 border border-slate-100 dark:border-slate-700 rounded-2xl flex items-center justify-center text-secondary dark:text-blue-400 shadow-sm shrink-0">
                             <span className="text-sm font-display font-black select-none">{profile.name[0]}</span>
                           </div>
                           
@@ -166,12 +166,12 @@ export default function Networking() {
                         </div>
 
                         <h3 className="text-base font-bold font-display text-slate-950 dark:text-white tracking-tight leading-none mb-1">{profile.name}</h3>
-                        <p className="text-xs text-slate-405 dark:text-slate-450 font-semibold mb-4">{profile.branch} Department • Year {profile.year}</p>
+                        <p className="text-xs text-slate-400 dark:text-slate-500 font-semibold mb-4">{profile.branch} Department • Year {profile.year}</p>
                         
                         {profile.company && (
                           <div className="mb-5 p-3.5 bg-slate-50 dark:bg-slate-800/40 rounded-xl border border-slate-100/50 dark:border-slate-800/50">
                             <p className="text-[9px] text-slate-400 dark:text-slate-500 uppercase font-black tracking-widest mb-1">Corporate Placement</p>
-                            <p className="text-xs font-bold text-slate-705 dark:text-slate-200 leading-snug">{profile.role} @ {profile.company}</p>
+                            <p className="text-xs font-bold text-slate-700 dark:text-slate-200 leading-snug">{profile.role} @ {profile.company}</p>
                           </div>
                         )}
                       </div>
@@ -187,12 +187,12 @@ export default function Networking() {
                   </motion.div>
                 ))
               ) : (
-                <div className="col-span-2 py-16 text-center bg-white dark:bg-slate-900 border border-dashed border-slate-205 dark:border-slate-800 p-8 rounded-[32px] flex flex-col items-center justify-center space-y-4 shadow-sm">
-                  <div className="w-14 h-14 bg-slate-50 dark:bg-slate-850 text-slate-300 dark:text-slate-700 border border-slate-100 rounded-2xl flex items-center justify-center">
+                <div className="col-span-2 py-16 text-center bg-white dark:bg-slate-900 border border-dashed border-slate-200 dark:border-slate-800 p-8 rounded-[32px] flex flex-col items-center justify-center space-y-4 shadow-sm">
+                  <div className="w-14 h-14 bg-slate-50 dark:bg-slate-900 text-slate-300 dark:text-slate-700 border border-slate-100 rounded-2xl flex items-center justify-center">
                     <UserIcon size={24} />
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-slate-805 dark:text-white">Mentorship Records Clear</p>
+                    <p className="text-sm font-semibold text-slate-800 dark:text-white">Mentorship Records Clear</p>
                     <p className="text-xs text-slate-400 mt-1">No seniors match specified department or filter tags.</p>
                   </div>
                 </div>
@@ -212,7 +212,7 @@ export default function Networking() {
                     onClick={() => openChat(chat)}
                     className="w-full flex items-center gap-3 p-3 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800 border border-transparent hover:border-slate-100 dark:hover:border-slate-700 text-left group transition-all"
                   >
-                    <div className="w-9 h-9 bg-slate-50 dark:bg-slate-850 rounded-xl flex items-center justify-center text-secondary dark:text-blue-450 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all border border-slate-100/50 dark:border-slate-750/55 shrink-0 select-none">
+                    <div className="w-9 h-9 bg-slate-50 dark:bg-slate-900 rounded-xl flex items-center justify-center text-secondary dark:text-blue-400 group-hover:bg-secondary group-hover:text-white group-hover:border-transparent transition-all border border-slate-100/50 dark:border-slate-800/55 shrink-0 select-none">
                       <span className="text-xs font-bold font-display uppercase">{chat.name[0]}</span>
                     </div>
                     <div className="flex-1 min-w-0">
@@ -248,9 +248,9 @@ export default function Networking() {
               className="w-full max-w-lg bg-white dark:bg-slate-900 rounded-[32px] shadow-premium-xl overflow-hidden flex flex-col h-[550px] border border-slate-100 dark:border-slate-800"
             >
               {/* Overlay Header */}
-              <div className="p-4.5 lg:p-5 border-b border-slate-100 dark:border-slate-850 flex items-center justify-between bg-white dark:bg-slate-900">
+              <div className="p-4.5 lg:p-5 border-b border-slate-100 dark:border-slate-900 flex items-center justify-between bg-white dark:bg-slate-900">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-705 rounded-xl flex items-center justify-center text-secondary shrink-0 font-bold text-xs select-none">
+                  <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-xl flex items-center justify-center text-secondary shrink-0 font-bold text-xs select-none">
                     {activeChat.name[0]}
                   </div>
                   <div>
@@ -261,7 +261,7 @@ export default function Networking() {
                 
                 <button 
                   onClick={() => setActiveChat(null)}
-                  className="p-1.5 hover:bg-slate-100 dark:hover:bg-slate-805 rounded-full transition-colors text-slate-400 hover:text-slate-700"
+                  className="p-1.5 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors text-slate-400 hover:text-slate-700"
                 >
                   <X size={18} />
                 </button>
@@ -277,7 +277,7 @@ export default function Networking() {
                     <div className={`max-w-[80%] px-4.5 py-2.5 rounded-2xl text-xs leading-relaxed shadow-sm ${
                       msg.senderId === user?.id 
                         ? 'bg-secondary text-white rounded-tr-none shadow-blue-500/10' 
-                        : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-205 border border-slate-100 dark:border-slate-705 rounded-tl-none'
+                        : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-100 dark:border-slate-700 rounded-tl-none'
                     }`}>
                       {msg.text}
                     </div>
@@ -286,7 +286,7 @@ export default function Networking() {
               </div>
 
               {/* Chat input box */}
-              <form onSubmit={handleSendMessage} className="p-4 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-850 flex gap-3.5">
+              <form onSubmit={handleSendMessage} className="p-4 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-900 flex gap-3.5">
                 <input 
                   type="text"
                   placeholder="Formulate your networking query here..."

@@ -105,7 +105,7 @@ export default function Discuss() {
         </Card>
       ) : (
         <div className="p-6 bg-blue-500/5 border border-secondary/10 text-center rounded-[24px]">
-          <p className="text-secondary dark:text-blue-450 font-bold text-sm">Sign in to publish discussion threads or help peers with answers.</p>
+          <p className="text-secondary dark:text-blue-400 font-bold text-sm">Sign in to publish discussion threads or help peers with answers.</p>
         </div>
       )}
 
@@ -119,12 +119,12 @@ export default function Discuss() {
               className="bg-white dark:bg-slate-900 rounded-[24px] shadow-premium hover:shadow-premium-xl border border-slate-100/90 dark:border-slate-800/60 overflow-hidden transition-all duration-300"
             >
               <div 
-                className="p-6 lg:p-7 cursor-pointer hover:bg-slate-50/50 dark:hover:bg-slate-850 transition-all"
+                className="p-6 lg:p-7 cursor-pointer hover:bg-slate-50/50 dark:hover:bg-slate-900 transition-all"
                 onClick={() => setExpandedId(expandedId === q.id ? null : q.id)}
               >
                 <div className="flex justify-between items-start gap-4 mb-4">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-705 rounded-xl flex items-center justify-center text-slate-500 shrink-0 select-none font-bold text-xs">
+                    <div className="w-10 h-10 bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-xl flex items-center justify-center text-slate-500 shrink-0 select-none font-bold text-xs">
                       {q.authorName[0]}
                     </div>
                     <div>
@@ -173,13 +173,13 @@ export default function Discuss() {
                         {q.answers.map((ans) => (
                           <div key={ans.id} className="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-100 dark:border-slate-800/80 shadow-premium">
                             <div className="flex items-center gap-2 mb-2">
-                              <div className="w-6 h-6 bg-slate-100 dark:bg-slate-850 rounded-lg flex items-center justify-center text-[9px] font-bold text-slate-500 shrink-0 select-none">
+                              <div className="w-6 h-6 bg-slate-100 dark:bg-slate-900 rounded-lg flex items-center justify-center text-[9px] font-bold text-slate-500 shrink-0 select-none">
                                 {ans.authorName[0]}
                               </div>
                               <span className="text-xs font-bold text-slate-900 dark:text-white">{ans.authorName}</span>
                               <span className="text-[10px] text-slate-400 dark:text-slate-500 font-bold uppercase tracking-wider">• {new Date(ans.timestamp).toLocaleDateString()}</span>
                             </div>
-                            <p className="text-xs text-slate-605 dark:text-slate-350 leading-relaxed pl-8">
+                            <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed pl-8">
                               {ans.text}
                             </p>
                           </div>
@@ -211,7 +211,7 @@ export default function Discuss() {
           ))
         ) : (
           <div className="text-center py-20 flex flex-col items-center justify-center space-y-4 bg-white dark:bg-slate-900 rounded-[32px] border border-dashed border-slate-200 dark:border-slate-800 p-8 shadow-sm">
-            <div className="w-14 h-14 bg-slate-50 dark:bg-slate-850 border border-slate-150 dark:border-slate-800 text-slate-300 dark:text-slate-700 rounded-2xl flex items-center justify-center">
+            <div className="w-14 h-14 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-300 dark:text-slate-700 rounded-2xl flex items-center justify-center">
               <MessageSquare size={24} />
             </div>
             <div>
